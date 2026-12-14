@@ -1,5 +1,5 @@
 # Author: Andrew W. Johnson
-# Version: 2.21
+# Version: 2.22
 # Date: 2026.03.31
 # Organization: Stony Brook University/DoIT
 #
@@ -51,6 +51,7 @@ alias inventory='/usr/bin/sudo /usr/local/bin/jamf recon'
 alias nudgeLog="/usr/bin/sudo /usr/bin/log stream --predicate 'subsystem == \"com.github.macadmins.Nudge\"' --info"
 alias JamfAppLog="/usr/bin/sudo /usr/bin/log stream --predicate '(process=\"appstored\") && ((eventMessage contains \"Allowing start\") || (eventMessage contains \"Downloading payload\") || (eventMessage contains \"Beginning installation\") || (eventMessage contains \"Waiting for installation to complete\") || (eventMessage contains \"Completing installation\") || (eventMessage contains \"Beginning final\") || (eventMessage contains \"Finishing with final phase\") || (eventMessage contains \"Removed temporary download folder\"))'"
 alias rhost="/usr/bin/ssh-keygen -R "
+vers="2.22"
 
 	# Shell prompt configuration
 PS1='%B%K{blue}%F{white}[%m %n] %~ %#%f%k%b'
